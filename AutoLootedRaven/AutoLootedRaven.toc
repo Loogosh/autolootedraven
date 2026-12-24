@@ -1,6 +1,6 @@
 ## Interface: 11402
 ## Title: AutoLootedRaven
-## Notes: Fast auto-loot after native move-stop. Needs RavenEra ScanCorpses/InteractIn.
+## Notes: Fast auto-loot after native move-stop. Requires RavenEra DLL: https://github.com/Loogosh/RavenEra
 ## Author: RavenCraft
 ## Version: 1.1.0
 AutoLootedRaven.lua
